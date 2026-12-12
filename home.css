@@ -12,8 +12,7 @@
 .shots img { flex: 1 0 0; min-width: 200px; width: 0; height: auto; border-radius: 24px; border: 1px solid var(--border); scroll-snap-align: center; }
 .caption { text-align: center; color: var(--text-muted); font-size: 0.8rem; }
 .steps h3 { margin: 0; font-size: 1.05rem; }
-.web-editor, .closing { text-align: center; }
-.web-editor p { max-width: 480px; margin: 0 auto 20px; color: var(--text-muted); }
+.closing { text-align: center; }
 @media (max-width: 520px) {
   .hero h1 { font-size: 2rem; }
   .shots img { flex: 0 0 68%; width: auto; }
