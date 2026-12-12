@@ -8,7 +8,7 @@
 .badge-play { width: auto; height: 71px; margin: -11px -12px; }
 .badge-apple { width: auto; height: 48px; }
 .trademarks { text-align: center; color: var(--text-muted); font-size: 0.7rem; padding: 16px 24px 0; }
-.shots { display: flex; gap: 14px; margin: 8px -24px 0; padding: 0 24px 8px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.shots { display: flex; gap: 14px; margin: 0 -24px; padding: 0 24px 8px; overflow-x: auto; scroll-snap-type: x mandatory; }
 .shots img { flex: 1 0 0; min-width: 200px; width: 0; height: auto; border-radius: 24px; border: 1px solid var(--border); scroll-snap-align: center; }
 .caption { text-align: center; color: var(--text-muted); font-size: 0.8rem; }
 .steps h3 { margin: 0; font-size: 1.05rem; }
