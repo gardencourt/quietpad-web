@@ -20,3 +20,38 @@
   .site-footer { flex-wrap: wrap; }
   .site-footer .footer-tagline { width: 100%; }
 }
+
+/* Web editor badge, sized and styled to sit beside the two store badges. */
+.badge-web {
+  height: 48px; min-width: 150px; justify-content: center; gap: 8px; padding: 0 12px;
+  background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 8px;
+  text-decoration: none; font-size: 1.15rem; font-weight: 600; line-height: 1.1;
+}
+.badge-web img { border-radius: 6px; }
+.badge-web small { display: block; font-size: 0.65rem; font-weight: 400; }
+
+/* Compact layout, so the advantages are visible without much scrolling. */
+main, .site-footer { max-width: 1040px; }
+.site-header { padding: 10px 24px; }
+.hero { padding: 22px 24px 18px; margin-bottom: 0; }
+.hero h1 { margin: 0 0 8px; }
+.hero-sub { margin: 0 auto 16px; max-width: 640px; }
+.hero-hint { margin: 10px 0 0; }
+.features, .how { padding: 20px 0; }
+.section-heading { margin: 0 0 14px; }
+.feature-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.feature-card { padding: 14px; }
+.feature-card .feature-mark { width: 26px; height: 26px; font-size: 0.85rem; margin: 0 6px 0 0; vertical-align: middle; }
+.feature-card h3 { display: inline; font-size: 0.98rem; vertical-align: middle; }
+.feature-card p { margin-top: 8px; font-size: 0.88rem; line-height: 1.4; }
+@media (max-width: 800px) { .feature-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) {
+  main { padding: 0 16px; }
+  .hero { margin: 0 -16px; padding: 18px 16px 14px; }
+  .hero h1 { font-size: 1.7rem; }
+  .hero-sub { font-size: 0.95rem; }
+  .feature-grid { gap: 8px; }
+  .feature-card { padding: 10px; }
+  .feature-card h3 { font-size: 0.88rem; }
+  .feature-card p { font-size: 0.8rem; margin-top: 6px; }
+}
