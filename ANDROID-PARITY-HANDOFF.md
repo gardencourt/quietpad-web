@@ -6,6 +6,15 @@ you're starting a fresh Claude Code session for the web app, read this file
 first — a session rooted here doesn't automatically see anything from the
 Android project's memory.
 
+## Landing page and hosting (2026-12-12)
+
+- `index.html` + `home.css` are now a marketing page (store links, features,
+  screenshots in `img/`, link to `edit/`). Branch `feature/marketing-home`.
+- Live hosting is still GitHub Pages. `wrangler.jsonc` + `.assetsignore` on that
+  branch prepare `main` (static, no build) for Cloudflare: clear the dashboard
+  build command, add the custom domain, then move DNS (keep the MX records for
+  hello@quietpad.co.uk). This is separate from the `web-app` plan below.
+
 ## Do we need a new project? No.
 
 This repo (`gardencourt/quietpad-web`, local `C:\Users\arvin\quietpad-web`)

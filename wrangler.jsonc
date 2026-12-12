@@ -1,0 +1,7 @@
+// Serves this static site (no build step) as Cloudflare Workers Static Assets.
+// .assetsignore keeps repo files out of the public site.
+{
+  "name": "quietpad-web",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "." }
+}
