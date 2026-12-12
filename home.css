@@ -47,6 +47,7 @@ main, .site-footer { max-width: 1040px; }
 @media (max-width: 800px) { .feature-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) {
   main { padding: 0 16px; }
+  .shots { margin: 0 -16px; padding: 0 16px 8px; }
   .hero { margin: 0 -16px; padding: 18px 16px 14px; }
   .hero h1 { font-size: 1.7rem; }
   .hero-sub { font-size: 0.95rem; }
